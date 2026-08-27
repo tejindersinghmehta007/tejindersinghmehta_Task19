@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Booking App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">ServiceBook</div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+
+        <div class="user-area">
+            <span>Welcome, Tejinder</span>
+            <button class="logout-btn">Logout</button>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <!-- Left Section -->
+        <section class="cart-section">
+
+            <h2>Added Items</h2>
+
+            <div id="empty-cart" class="empty-cart">
+                No items have been added yet.
+            </div>
+
+            <div id="cart-items"></div>
+
+            <div class="total-box">
+                <h3>Total Amount</h3>
+                <h2>₹<span id="total-amount">0</span></h2>
+            </div>
+
+        </section>
+
+        <!-- Right Section -->
+        <section class="services-section" id="services">
+
+            <h1>Browse Our Services</h1>
+
+            <p class="description">
+                Explore our professional services and choose the services
+                you need. Add your selected services to the cart and book them.
+            </p>
+
+            <!-- Services -->
+            <div id="services-container" class="services-container"></div>
+
+                       <div class="booking-options">
+
+                <h3>Ready to book?</h3>
+
+                <p>
+                    Select your required services and add them to your cart.
+                </p>
+
+                <div class="booking-buttons">
+                    <button id="add-cart-btn" class="add-cart-btn">
+                        Add to Cart
+                    </button>
+
+                    <button id="book-btn" class="book-btn">
+                        Book Now
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- for Booking Form -->
+    <section class="booking-form-section" id="booking-form">
+
+        <div class="booking-form">
+
+            <h2>Book Now</h2>
+
+            <form id="bookingForm">
+
+                <label for="fullName">Full Name</label>
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit" class="submit-btn">
+                    Book Now
+                </button>
+
+            </form>
+
+            <p id="booking-message"></p>
+
+        </div>
+
+    </section>
+
+    <footer id="contact">
+        <p>© 2026 ServiceBook | All Rights Reserved</p>
+    </footer>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
